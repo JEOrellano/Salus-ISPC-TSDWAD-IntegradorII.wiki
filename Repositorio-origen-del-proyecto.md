@@ -1,0 +1,3 @@
+# El grupo se reagrupa y decide hacer un repositorio nuevo, en el cual deben informar el repo anterior donde estaba el proyecto previo asi verificar esos avances. IMPORTANTE dejar evidencias en la WIKI como notas aclaratorias. También tener las carpetas sugeridas   documentación, back y front y que se encuentre fácilmente el link del repo anterior con las maquetas
+
+## [https://github.com/mtkz00/ISPC-Salus](https://github.com/mtkz00/ISPC-Salus)
