@@ -10,3 +10,4 @@ https://docs.google.com/spreadsheets/d/15h9gq4ULlC-5f6gmqN217z1Pi5IFv7Jwkt9pY_Q8
 
 También se intento dejar planteado el sprint 0, falto asignar la totalidad de las tareas, dejando a una auto asignación.
 Pero se asignaron tareas a todo el equipo para ir dando forma el buen desarrollo del proyecto, tareas de documentación.
+https://github.com/users/JEOrellano/projects/2/views/1
