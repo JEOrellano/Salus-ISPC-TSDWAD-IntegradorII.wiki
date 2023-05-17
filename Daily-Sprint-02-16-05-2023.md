@@ -3,7 +3,7 @@ En esta ceremonia pusimos sobre la mesa los puntos que estan deteniendo el avanc
 
 # _Back:_
 * manejo de clavesconcatenadas en Django.
-* compartir carpeta virtualizada con venv para trabajo conjunto sobre una misma versión.
+* compartir carpeta virtualizada con venv para trabajo conjunto sobre una misma versión en Django.
 
 https://drive.google.com/file/d/1DW-F1ZW4RcsbApLsUNc-AkI1F0jJ0zDA/view?usp=sharing
 
