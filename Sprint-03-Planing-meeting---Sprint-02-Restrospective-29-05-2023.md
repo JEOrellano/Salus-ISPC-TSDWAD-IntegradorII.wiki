@@ -1,8 +1,8 @@
-# Seremonia Spritn Planing Meeting 03 29/05/2023
-* Se analizo el Strint 03
+# **Ceremonia Sprint Planning Meeting 03 29/05/2023**
+* Se analizo el Sprint 03
 * Se asigno tareas
 
-# Seremonia Sprint 02 Retrospective
-* Se analizo el resolver temas sobre Framework Django y claves concatenadas
-* Como resolver el comaprtir Bckend por Virtual Env
+# **Ceremonia Sprint 02 Retrospective**
+* Se analizaron temas a resolver sobre Framework Django y claves concatenadas
+* Como resolver el compartir Backend por Virtual Env
 https://youtu.be/ENIpFcQAQbY
