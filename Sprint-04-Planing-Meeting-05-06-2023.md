@@ -5,4 +5,4 @@
 
 ## Tambien se planifico las ceremonias Sprint Daily
 * Miercoles 7/06/2023 23 pm
-* Viernes 10/06/2023 23 pm
+* Viernes 6/06/2023 23 pm
