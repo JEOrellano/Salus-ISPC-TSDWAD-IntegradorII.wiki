@@ -1,0 +1,16 @@
+# Levantar back knox
+
+https://youtu.be/L62hPST8-MI
+
+python -m venv entornoKanox
+### desde la carpeta Script/
+python -m pip install mysqlclient
+python -m pip install Django
+python -m pip install djangorestframework
+python -m pip install django-cors-headers
+python -m pip install django-rest-knox
+### desde el proyecto (crear la base de datos)
+python manage.py makemigrations
+python manage.py migrate
+python manage.py createsuperuser
+python manage.py runserver
