@@ -9,6 +9,7 @@ https://youtu.be/L62hPST8-MI
 * python -m pip install djangorestframework
 * python -m pip install django-cors-headers
 * python -m pip install django-rest-knox
+* python -m pip install mercadopago
 ### desde el proyecto (crear la base de datos)
 * python manage.py makemigrations
 * python manage.py migrate
