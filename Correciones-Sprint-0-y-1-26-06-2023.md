@@ -5,6 +5,7 @@
 * https://acceso.ispc.edu.ar/mod/forum/discuss.php?d=53000
 
 Para la elaboración de la corrección se coordino mediante Discord y el trabajo conjunto de manera online en archivos formato draw.io y dialogo chat WhatsApp
+
 ![image](https://github.com/JEOrellano/Salus-ISPC-TSDWAD-IntegradorII/assets/95329694/c41686cf-8bdb-4d80-8c4f-8bc3fb572e8c)
 ## Se corrigió DER
 ![DER CORRECION 0-1](https://github.com/JEOrellano/Salus-ISPC-TSDWAD-IntegradorII/assets/95329694/3658f7ee-e6d7-49d5-a65d-e42704dbaec2)
