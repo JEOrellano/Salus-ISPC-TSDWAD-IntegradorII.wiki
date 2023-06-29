@@ -1,3 +1,7 @@
+## Back de la demo
+### El backend funcional con el frontend mostrado en la demo se denomina: "entornoSalus"
+* Los metodos para levantar el mismo son los siguientes declarados en las siguientes instrucciones (solo se modifica el nombre del entorno).
+
 # Levantar back knox
 
 https://youtu.be/L62hPST8-MI
